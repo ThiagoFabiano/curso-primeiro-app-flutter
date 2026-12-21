@@ -1,18 +1,14 @@
-App de jogar dados
+# Primeiro App em Flutter — Jogo de Dados
 
-Meu primeiro app utilizando o Flutter seguindo o curso:
-Flutter & Dart - The Complete Guide [2023 Edition] by Maximilian Schwarzmüller.
+Primeiro aplicativo desenvolvido em **Flutter** (simulador simples de rolagem de dados), criado seguindo o curso *Flutter & Dart - The Complete Guide [2023 Edition]* (Maximilian Schwarzmüller).
 
+## O que foi praticado
+- Estrutura inicial de um projeto Flutter
+- Widgets `StatelessWidget` e `StatefulWidget`
+- Uso de assets locais e manipulação de estado simples
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Como executar
+```bash
+flutter pub get
+flutter run
+```
